@@ -1,0 +1,24 @@
+/* Rozakos brand color tokens - extracted from live rozakos.com theme (2026-07-03).
+ * Source of truth: tokens/colors.json. Do not add colors here without updating the JSON. */
+:root {
+  /* core */
+  --rzk-ink:   #2C2C3E;  /* --fs-color-primary  (the 'Rozakos blue': dark ink-navy) */
+  --rzk-red:   #A5211E;  /* --fs-color-secondary (brand red; canonical over #A5211F) */
+  --rzk-white: #FFFFFF;
+
+  /* neutrals */
+  --rzk-black:    #000000;
+  --rzk-grey-900: #1F1F1F;
+  --rzk-grey-800: #313131;
+  --rzk-grey-200: #DDDDDD;
+  --rzk-grey-100: #EEEEEE;
+  --rzk-grey-50:  #F4F4F4;
+
+  /* semantic */
+  --rzk-success: #2FB1A2;
+  --rzk-alert:   #DC5A5A;
+
+  /* Mods & Repairs signature accent - RESERVED, intentionally unset.
+     Uncomment + fill after the differentiation decision in brand-guidelines.md:
+  --rzk-mr-accent: <TBD>; */
+}

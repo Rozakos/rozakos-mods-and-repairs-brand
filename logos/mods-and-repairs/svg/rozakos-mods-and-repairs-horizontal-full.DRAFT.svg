@@ -1,0 +1,13 @@
+<!-- DRAFT v0 - starting point for Claude Design, generated 2026-07-03.
+     Mirrors the parent horizontal lockup (pill badge + wordmark) using the extracted
+     brand tokens. The robot mascot exists only as PNG (see /mascot) and is NOT embedded
+     here - vectorize it and add it to the left of the badge, as in the parent logo. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" role="img" aria-label="Rozakos Mods &amp; Repairs">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="8" y="20" width="484" height="72" rx="36" fill="none" stroke="#2C2C3E" stroke-width="6"/>
+    <rect x="22" y="32" width="188" height="48" rx="24" fill="#A5211E"/>
+    <text x="116" y="64" text-anchor="middle" font-size="27" font-weight="700" letter-spacing="3" fill="#FFFFFF">ROZAKOS</text>
+    <text x="348" y="65" text-anchor="middle" font-size="26" font-weight="700" letter-spacing="2.5" fill="#2C2C3E">MODS &amp; REPAIRS</text>
+    <text x="250" y="126" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="6" fill="#A5211E">BUILD YOUR IDEAS</text>
+  </g>
+</svg>

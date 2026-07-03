@@ -1,0 +1,22 @@
+{
+  "$meta": {
+    "source": "Extracted 2026-07-03 from live rozakos.com CSS (WP Rocket 'used CSS'). No webfont (Google Fonts or self-hosted) is loaded by the theme.",
+    "greek_latin": "The system stack below renders Greek + Latin natively on every platform (Segoe UI / SF / Roboto all include full Greek coverage)."
+  },
+  "families": {
+    "base": {
+      "stack": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+      "usage": "Body + headings site-wide (Flatsome default system stack, as used live)"
+    },
+    "logo": {
+      "stack": null,
+      "note": "The wordmark in rozakos-logo.webp uses a geometric sans (letterspaced caps) baked into the raster file - the source/typeface name is NOT on record. TODO for Claude Design: identify or standardize the logo face when vectorizing."
+    }
+  },
+  "weights": {
+    "regular": 400,
+    "medium": 500,
+    "bold": 700
+  },
+  "fonts_folder": "fonts/ is intentionally empty - no custom font files exist for this brand today."
+}

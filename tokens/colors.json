@@ -1,0 +1,77 @@
+{
+  "$meta": {
+    "source": "Extracted 2026-07-03 from live rozakos.com Flatsome theme CSS variables (--fs-color-* / --wp--preset--color--*)",
+    "note": "The 'Rozakos blue' used on the live site is the dark ink-navy #2C2C3E (--fs-color-primary). The brand red is #A5211E (--fs-color-secondary); a #A5211F variant also appears in a few rules - treat #A5211E as canonical."
+  },
+  "core": {
+    "ink": {
+      "value": "#2C2C3E",
+      "css": "--rzk-ink",
+      "source": "--fs-color-primary",
+      "usage": "Primary brand dark (wordmark 'INDUSTRIES', headings, outlines)"
+    },
+    "red": {
+      "value": "#A5211E",
+      "css": "--rzk-red",
+      "source": "--fs-color-secondary",
+      "usage": "Brand red (mascot, pill, tagline, CTAs)"
+    },
+    "white": {
+      "value": "#FFFFFF",
+      "css": "--rzk-white",
+      "source": "--wp--preset--color--white",
+      "usage": "Reversed text/logo elements"
+    }
+  },
+  "neutrals": {
+    "black": {
+      "value": "#000000",
+      "css": "--rzk-black",
+      "source": "--fs-color-base"
+    },
+    "grey-900": {
+      "value": "#1F1F1F",
+      "css": "--rzk-grey-900",
+      "source": "theme css"
+    },
+    "grey-800": {
+      "value": "#313131",
+      "css": "--rzk-grey-800",
+      "source": "theme css"
+    },
+    "grey-200": {
+      "value": "#DDDDDD",
+      "css": "--rzk-grey-200",
+      "source": "theme css"
+    },
+    "grey-100": {
+      "value": "#EEEEEE",
+      "css": "--rzk-grey-100",
+      "source": "theme css"
+    },
+    "grey-50": {
+      "value": "#F4F4F4",
+      "css": "--rzk-grey-50",
+      "source": "--color-headers-background"
+    }
+  },
+  "semantic": {
+    "success": {
+      "value": "#2FB1A2",
+      "css": "--rzk-success",
+      "source": "--fs-color-success"
+    },
+    "alert": {
+      "value": "#DC5A5A",
+      "css": "--rzk-alert",
+      "source": "--fs-color-alert"
+    }
+  },
+  "mods-and-repairs": {
+    "signature-accent": {
+      "value": null,
+      "css": "--rzk-mr-accent",
+      "note": "RESERVED - empty until the differentiation decision (see brand-guidelines.md TODO). Options: (A) lean on --rzk-red, (B) unique accent, (C) no color change - lockup/iconography only."
+    }
+  }
+}
